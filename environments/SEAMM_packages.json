@@ -1,7 +1,7 @@
 {
     "conceptdoi": "10.5281/zenodo.22970126",
-    "date": "2026-12-01T23:36:45.355653+00:00",
-    "doi": "10.5281/zenodo.24733691",
+    "date": "2026-12-03T04:45:20.722114+00:00",
+    "doi": "10.5281/zenodo.24769462",
     "format": 2,
     "lock": "seamm.lock.txt",
     "metadata": {
@@ -396,7 +396,7 @@
         "molsystem": {
             "description": "The molecular/crystal data model for SEAMM",
             "type": "Core package",
-            "version": "2026.11.23"
+            "version": "2026.12.2"
         },
         "mopac-step": {
             "description": "A SEAMM plug-in to setup, run and analyze semiempirical calculations with MOPAC",
@@ -536,7 +536,7 @@
         "seamm-thermochemistry": {
             "description": "A library for standardizing the quantum chemsitry energy reference.",
             "type": "Core package",
-            "version": "2026.11.25"
+            "version": "2026.12.4"
         },
         "seamm-util": {
             "description": "Utility methods for the SEAMM environment",
@@ -586,7 +586,7 @@
         "thermochemistry-step": {
             "description": "A SEAMM plug-in for calculating thermochemical functions",
             "type": "MolSSI plug-in",
-            "version": "2026.11.26.1"
+            "version": "2026.12.4"
         },
         "thermomechanical-step": {
             "description": "A SEAMM plug-in for calculating thermomechanical properties",
@@ -625,5 +625,5 @@
         }
     },
     "python": "3.12",
-    "zenodo_id": 24733691
+    "zenodo_id": 24769462
 }
