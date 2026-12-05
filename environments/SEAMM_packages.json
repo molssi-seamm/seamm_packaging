@@ -1,7 +1,7 @@
 {
     "conceptdoi": "10.5281/zenodo.22970126",
-    "date": "2026-12-04T05:49:16.865600+00:00",
-    "doi": "10.5281/zenodo.24815106",
+    "date": "2026-12-05T14:06:51.073886+00:00",
+    "doi": "10.5281/zenodo.24864440",
     "format": 2,
     "lock": "seamm.lock.txt",
     "metadata": {
@@ -266,7 +266,7 @@
         "active-learning-step": {
             "description": "A SEAMM plug-in for active learning of machine-learned force fields: scoring candidate structures with a committee, selecting them, and training committees",
             "type": "MolSSI plug-in",
-            "version": "2026.10.29.1"
+            "version": "2026.12.4"
         },
         "atomic-charges-step": {
             "description": "A SEAMM plug-in for calculation atomic charges using DDEC6, Bader, etc.",
@@ -396,7 +396,7 @@
         "molsystem": {
             "description": "The molecular/crystal data model for SEAMM",
             "type": "Core package",
-            "version": "2026.12.2"
+            "version": "2026.12.4"
         },
         "mopac-step": {
             "description": "A SEAMM plug-in to setup, run and analyze semiempirical calculations with MOPAC",
@@ -411,7 +411,7 @@
         "orca-step": {
             "description": "A SEAMM plug-in for ORCA (accurate molecular QM, incl. DLPNO-CCSD(T))",
             "type": "MolSSI plug-in",
-            "version": "2026.11.26"
+            "version": "2026.12.4"
         },
         "packmol-step": {
             "description": "A SEAMM plug-in for building periodic boxes of fluid using Packmol",
@@ -536,7 +536,7 @@
         "seamm-thermochemistry": {
             "description": "A library for standardizing the quantum chemsitry energy reference.",
             "type": "Core package",
-            "version": "2026.12.5"
+            "version": "2026.12.6.2"
         },
         "seamm-util": {
             "description": "Utility methods for the SEAMM environment",
@@ -586,7 +586,7 @@
         "thermochemistry-step": {
             "description": "A SEAMM plug-in for calculating thermochemical functions",
             "type": "MolSSI plug-in",
-            "version": "2026.12.5"
+            "version": "2026.12.5.1"
         },
         "thermomechanical-step": {
             "description": "A SEAMM plug-in for calculating thermomechanical properties",
@@ -625,5 +625,5 @@
         }
     },
     "python": "3.12",
-    "zenodo_id": 24815106
+    "zenodo_id": 24864440
 }
