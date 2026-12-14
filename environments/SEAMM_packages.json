@@ -1,7 +1,7 @@
 {
     "conceptdoi": "10.5281/zenodo.22970126",
-    "date": "2026-12-12T20:31:27.896240+00:00",
-    "doi": "10.5281/zenodo.25135801",
+    "date": "2026-12-14T22:11:44.639237+00:00",
+    "doi": "10.5281/zenodo.25213642",
     "format": 2,
     "lock": "seamm.lock.txt",
     "metadata": {
@@ -416,7 +416,7 @@
         "packmol-step": {
             "description": "A SEAMM plug-in for building periodic boxes of fluid using Packmol",
             "type": "MolSSI plug-in",
-            "version": "2026.10.21"
+            "version": "2026.12.14"
         },
         "psi4-step": {
             "description": "A SEAMM plug-in to setup, run and analyze quantum chemistry calculations using Psi4",
@@ -625,5 +625,5 @@
         }
     },
     "python": "3.12",
-    "zenodo_id": 25135801
+    "zenodo_id": 25213642
 }
