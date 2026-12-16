@@ -1,7 +1,7 @@
 {
     "conceptdoi": "10.5281/zenodo.22970126",
-    "date": "2026-12-16T00:58:09.282170+00:00",
-    "doi": "10.5281/zenodo.25262662",
+    "date": "2026-12-16T15:52:37.965372+00:00",
+    "doi": "10.5281/zenodo.25298501",
     "format": 2,
     "lock": "seamm.lock.txt",
     "metadata": {
@@ -396,7 +396,7 @@
         "molsystem": {
             "description": "The molecular/crystal data model for SEAMM",
             "type": "Core package",
-            "version": "2026.12.4"
+            "version": "2026.12.16"
         },
         "mopac-step": {
             "description": "A SEAMM plug-in to setup, run and analyze semiempirical calculations with MOPAC",
@@ -451,12 +451,12 @@
         "read-structure-step": {
             "description": "A SEAMM plug-in to read structures from file formats common in computational chemistry",
             "type": "MolSSI plug-in",
-            "version": "2026.11.19.2"
+            "version": "2026.12.16"
         },
         "seamm": {
             "description": "The core of the SEAMM environment and graphical interface.",
             "type": "Core package",
-            "version": "2026.11.23"
+            "version": "2026.12.16"
         },
         "seamm-ase": {
             "description": "Connector between SEAMM and ASE",
@@ -625,5 +625,5 @@
         }
     },
     "python": "3.12",
-    "zenodo_id": 25262662
+    "zenodo_id": 25298501
 }
