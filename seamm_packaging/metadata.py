@@ -303,6 +303,11 @@ metadata = {
             "thermomechanical "
             "properties"
         },
+        "training-set-analysis-step": {
+            "description": "A SEAMM plug-in that analyzes the structures, energies, "
+            "forces and stresses in a training set for machine-learned potentials, "
+            "and compares two labelings of them."
+        },
         "training-structures-step": {
             "description": "A SEAMM plug-in that makes distorted structures of a "
             "molecule for training machine-learned potentials: normal-mode "
