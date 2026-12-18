@@ -1,7 +1,7 @@
 {
     "conceptdoi": "10.5281/zenodo.22970126",
-    "date": "2026-12-18T11:02:37.901337+00:00",
-    "doi": "10.5281/zenodo.25379642",
+    "date": "2026-12-18T19:15:02.137809+00:00",
+    "doi": "10.5281/zenodo.25395852",
     "format": 2,
     "lock": "seamm.lock.txt",
     "metadata": {
@@ -206,6 +206,9 @@
             },
             "thermomechanical-step": {
                 "description": "A SEAMM plug-in for calculating thermomechanical properties"
+            },
+            "training-set-analysis-step": {
+                "description": "A SEAMM plug-in that analyzes the structures, energies, forces and stresses in a training set for machine-learned potentials, and compares two labelings of them."
             },
             "training-structures-step": {
                 "description": "A SEAMM plug-in that makes distorted structures of a molecule for training machine-learned potentials: normal-mode samples, torsion scans and bond stretches."
@@ -593,6 +596,11 @@
             "type": "MolSSI plug-in",
             "version": "2026.3.1"
         },
+        "training-set-analysis-step": {
+            "description": "A SEAMM plug-in that analyzes the structures, energies, forces and stresses in a training set for machine-learned potentials, and compares two labelings of them.",
+            "type": "MolSSI plug-in",
+            "version": "2026.12.18"
+        },
         "training-structures-step": {
             "description": "A SEAMM plug-in that makes distorted structures of a molecule for training machine-learned potentials: normal-mode samples, torsion scans and bond stretches.",
             "type": "MolSSI plug-in",
@@ -625,5 +633,5 @@
         }
     },
     "python": "3.12",
-    "zenodo_id": 25379642
+    "zenodo_id": 25395852
 }
