@@ -1,7 +1,7 @@
 {
     "conceptdoi": "10.5281/zenodo.22970126",
-    "date": "2026-12-19T10:32:53.698627+00:00",
-    "doi": "10.5281/zenodo.25415119",
+    "date": "2026-12-20T10:40:28.721423+00:00",
+    "doi": "10.5281/zenodo.25447896",
     "format": 2,
     "lock": "seamm.lock.txt",
     "metadata": {
@@ -399,7 +399,7 @@
         "molsystem": {
             "description": "The molecular/crystal data model for SEAMM",
             "type": "Core package",
-            "version": "2026.12.16"
+            "version": "2026.12.19"
         },
         "mopac-step": {
             "description": "A SEAMM plug-in to setup, run and analyze semiempirical calculations with MOPAC",
@@ -459,7 +459,7 @@
         "seamm": {
             "description": "The core of the SEAMM environment and graphical interface.",
             "type": "Core package",
-            "version": "2026.12.16"
+            "version": "2026.12.19"
         },
         "seamm-ase": {
             "description": "Connector between SEAMM and ASE",
@@ -504,7 +504,7 @@
         "seamm-manager": {
             "description": "The manager for SEAMM (Simulation Environment for Atomistic and Molecular Simulations): installs, updates and configures SEAMM in a uv-managed environment.",
             "type": "Core package",
-            "version": "2026.11.20"
+            "version": "2026.12.19"
         },
         "seamm-mbe": {
             "description": "A library for many-body expansion (MBE) corrections in SEAMM",
@@ -544,7 +544,7 @@
         "seamm-util": {
             "description": "Utility methods for the SEAMM environment",
             "type": "Core package",
-            "version": "2026.10.30"
+            "version": "2026.12.19"
         },
         "seamm-widgets": {
             "description": "Specialized tkinter widgets for SEAMM",
@@ -633,5 +633,5 @@
         }
     },
     "python": "3.12",
-    "zenodo_id": 25415119
+    "zenodo_id": 25447896
 }
