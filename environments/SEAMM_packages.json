@@ -1,7 +1,7 @@
 {
     "conceptdoi": "10.5281/zenodo.22970126",
-    "date": "2026-12-20T10:40:28.721423+00:00",
-    "doi": "10.5281/zenodo.25447896",
+    "date": "2026-12-21T12:47:32.180404+00:00",
+    "doi": "10.5281/zenodo.25489345",
     "format": 2,
     "lock": "seamm.lock.txt",
     "metadata": {
@@ -454,12 +454,12 @@
         "read-structure-step": {
             "description": "A SEAMM plug-in to read structures from file formats common in computational chemistry",
             "type": "MolSSI plug-in",
-            "version": "2026.12.16"
+            "version": "2026.12.20"
         },
         "seamm": {
             "description": "The core of the SEAMM environment and graphical interface.",
             "type": "Core package",
-            "version": "2026.12.19"
+            "version": "2026.12.20"
         },
         "seamm-ase": {
             "description": "Connector between SEAMM and ASE",
@@ -484,7 +484,7 @@
         "seamm-exec": {
             "description": "Classes to execute background codes for SEAMM",
             "type": "Core package",
-            "version": "2026.11.27"
+            "version": "2026.12.20"
         },
         "seamm-ff-util": {
             "description": "Utility routines for handling forcefields in SEAMM",
@@ -504,7 +504,7 @@
         "seamm-manager": {
             "description": "The manager for SEAMM (Simulation Environment for Atomistic and Molecular Simulations): installs, updates and configures SEAMM in a uv-managed environment.",
             "type": "Core package",
-            "version": "2026.12.19"
+            "version": "2026.12.20.1"
         },
         "seamm-mbe": {
             "description": "A library for many-body expansion (MBE) corrections in SEAMM",
@@ -544,7 +544,7 @@
         "seamm-util": {
             "description": "Utility methods for the SEAMM environment",
             "type": "Core package",
-            "version": "2026.12.19"
+            "version": "2026.12.20"
         },
         "seamm-widgets": {
             "description": "Specialized tkinter widgets for SEAMM",
@@ -633,5 +633,5 @@
         }
     },
     "python": "3.12",
-    "zenodo_id": 25447896
+    "zenodo_id": 25489345
 }
