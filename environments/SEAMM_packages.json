@@ -1,7 +1,7 @@
 {
     "conceptdoi": "10.5281/zenodo.22970126",
-    "date": "2026-12-21T12:47:32.180404+00:00",
-    "doi": "10.5281/zenodo.25489345",
+    "date": "2026-12-25T11:59:58.275390+00:00",
+    "doi": "10.5281/zenodo.25526402",
     "format": 2,
     "lock": "seamm.lock.txt",
     "metadata": {
@@ -404,7 +404,7 @@
         "mopac-step": {
             "description": "A SEAMM plug-in to setup, run and analyze semiempirical calculations with MOPAC",
             "type": "MolSSI plug-in",
-            "version": "2026.11.26"
+            "version": "2026.12.22"
         },
         "normal-mode-sampling-step": {
             "description": "A SEAMM plug-in for Wigner/thermal normal-mode sampling of the Hessian to generate displaced structures.",
@@ -414,7 +414,7 @@
         "orca-step": {
             "description": "A SEAMM plug-in for ORCA (accurate molecular QM, incl. DLPNO-CCSD(T))",
             "type": "MolSSI plug-in",
-            "version": "2026.12.17.1"
+            "version": "2026.12.22"
         },
         "packmol-step": {
             "description": "A SEAMM plug-in for building periodic boxes of fluid using Packmol",
@@ -484,7 +484,7 @@
         "seamm-exec": {
             "description": "Classes to execute background codes for SEAMM",
             "type": "Core package",
-            "version": "2026.12.20"
+            "version": "2026.12.22"
         },
         "seamm-ff-util": {
             "description": "Utility routines for handling forcefields in SEAMM",
@@ -504,7 +504,7 @@
         "seamm-manager": {
             "description": "The manager for SEAMM (Simulation Environment for Atomistic and Molecular Simulations): installs, updates and configures SEAMM in a uv-managed environment.",
             "type": "Core package",
-            "version": "2026.12.20.1"
+            "version": "2026.12.23"
         },
         "seamm-mbe": {
             "description": "A library for many-body expansion (MBE) corrections in SEAMM",
@@ -519,7 +519,7 @@
         "seamm-mdi": {
             "description": "A reusable MolSSI Driver Interface (MDI) facility for driving engines from SEAMM steps.",
             "type": "Core package",
-            "version": "2026.11.26"
+            "version": "2026.12.22"
         },
         "seamm-optimizer": {
             "description": "A robust geometry optimizer for SEAMM: internal coordinates, model or cheap-level Hessians, and a check for a minimum.",
@@ -629,9 +629,9 @@
         "xtb-step": {
             "description": "A SEAMM plug-in for the xTB family of extended tight-binding methods",
             "type": "MolSSI plug-in",
-            "version": "2026.11.26"
+            "version": "2026.12.22"
         }
     },
     "python": "3.12",
-    "zenodo_id": 25489345
+    "zenodo_id": 25526402
 }
