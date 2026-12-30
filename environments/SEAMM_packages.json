@@ -1,7 +1,7 @@
 {
     "conceptdoi": "10.5281/zenodo.22970126",
-    "date": "2026-12-29T13:23:47.617879+00:00",
-    "doi": "10.5281/zenodo.25755780",
+    "date": "2026-12-30T12:39:11.011559+00:00",
+    "doi": "10.5281/zenodo.25792631",
     "format": 2,
     "lock": "seamm.lock.txt",
     "metadata": {
@@ -399,12 +399,12 @@
         "molsystem": {
             "description": "The molecular/crystal data model for SEAMM",
             "type": "Core package",
-            "version": "2026.12.19"
+            "version": "2026.12.29"
         },
         "mopac-step": {
             "description": "A SEAMM plug-in to setup, run and analyze semiempirical calculations with MOPAC",
             "type": "MolSSI plug-in",
-            "version": "2026.12.22"
+            "version": "2026.12.29"
         },
         "normal-mode-sampling-step": {
             "description": "A SEAMM plug-in for Wigner/thermal normal-mode sampling of the Hessian to generate displaced structures.",
@@ -454,7 +454,7 @@
         "read-structure-step": {
             "description": "A SEAMM plug-in to read structures from file formats common in computational chemistry",
             "type": "MolSSI plug-in",
-            "version": "2026.12.20"
+            "version": "2026.12.29"
         },
         "seamm": {
             "description": "The core of the SEAMM environment and graphical interface.",
@@ -539,7 +539,7 @@
         "seamm-thermochemistry": {
             "description": "A library for standardizing the quantum chemsitry energy reference.",
             "type": "Core package",
-            "version": "2026.12.29"
+            "version": "2026.12.29.1"
         },
         "seamm-util": {
             "description": "Utility methods for the SEAMM environment",
@@ -609,7 +609,7 @@
         "vasp-step": {
             "description": "A SEAMM plug-in for VASP, a planewave DFT code",
             "type": "MolSSI plug-in",
-            "version": "2026.10.18"
+            "version": "2026.12.29"
         },
         "vibrational-analysis-step": {
             "description": "A SEAMM plug-in for anharmonic vibrational frequencies and zero-point energies by second-order vibrational perturbation theory (VPT2), with any Model Chemistry",
@@ -633,5 +633,5 @@
         }
     },
     "python": "3.12",
-    "zenodo_id": 25755780
+    "zenodo_id": 25792631
 }
