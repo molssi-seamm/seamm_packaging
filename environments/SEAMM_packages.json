@@ -1,7 +1,7 @@
 {
     "conceptdoi": "10.5281/zenodo.22970126",
-    "date": "2026-12-30T12:39:11.011559+00:00",
-    "doi": "10.5281/zenodo.25792631",
+    "date": "2026-12-31T12:55:57.537933+00:00",
+    "doi": "10.5281/zenodo.25834516",
     "format": 2,
     "lock": "seamm.lock.txt",
     "metadata": {
@@ -384,7 +384,7 @@
         "loop-step": {
             "description": "A SEAMM plug-in which provides loops in flowcharts.",
             "type": "MolSSI plug-in",
-            "version": "2026.11.23"
+            "version": "2026.12.30"
         },
         "mbe-step": {
             "description": "A SEAMM plug-in for many-body expansion (MBE) corrections of energies and forces.",
@@ -404,7 +404,7 @@
         "mopac-step": {
             "description": "A SEAMM plug-in to setup, run and analyze semiempirical calculations with MOPAC",
             "type": "MolSSI plug-in",
-            "version": "2026.12.29"
+            "version": "2026.12.30"
         },
         "normal-mode-sampling-step": {
             "description": "A SEAMM plug-in for Wigner/thermal normal-mode sampling of the Hessian to generate displaced structures.",
@@ -484,7 +484,7 @@
         "seamm-exec": {
             "description": "Classes to execute background codes for SEAMM",
             "type": "Core package",
-            "version": "2026.12.22"
+            "version": "2026.12.30"
         },
         "seamm-ff-util": {
             "description": "Utility routines for handling forcefields in SEAMM",
@@ -504,7 +504,7 @@
         "seamm-manager": {
             "description": "The manager for SEAMM (Simulation Environment for Atomistic and Molecular Simulations): installs, updates and configures SEAMM in a uv-managed environment.",
             "type": "Core package",
-            "version": "2026.12.23"
+            "version": "2026.12.30"
         },
         "seamm-mbe": {
             "description": "A library for many-body expansion (MBE) corrections in SEAMM",
@@ -529,7 +529,7 @@
         "seamm-scheduler": {
             "description": "Queueing systems (SLURM, PBS) for SEAMM: submit, poll and cancel jobs and tasks, with local and SSH transports.",
             "type": "Core package",
-            "version": "2026.12.3"
+            "version": "2026.12.30"
         },
         "seamm-slurm": {
             "description": "SLURM back-end (submit/poll/cancel) for SEAMM, with local and SSH transports.",
@@ -544,7 +544,7 @@
         "seamm-util": {
             "description": "Utility methods for the SEAMM environment",
             "type": "Core package",
-            "version": "2026.12.20"
+            "version": "2026.12.30"
         },
         "seamm-widgets": {
             "description": "Specialized tkinter widgets for SEAMM",
@@ -609,7 +609,7 @@
         "vasp-step": {
             "description": "A SEAMM plug-in for VASP, a planewave DFT code",
             "type": "MolSSI plug-in",
-            "version": "2026.12.29"
+            "version": "2026.12.30"
         },
         "vibrational-analysis-step": {
             "description": "A SEAMM plug-in for anharmonic vibrational frequencies and zero-point energies by second-order vibrational perturbation theory (VPT2), with any Model Chemistry",
@@ -633,5 +633,5 @@
         }
     },
     "python": "3.12",
-    "zenodo_id": 25792631
+    "zenodo_id": 25834516
 }
